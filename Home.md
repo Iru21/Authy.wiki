@@ -1,1 +1,1 @@
-Welcome to the Authy wiki!
+- [**Translate Authy**](https://github.com/Iru21/Authy/wiki/Translating-Authy-to-your-language)
