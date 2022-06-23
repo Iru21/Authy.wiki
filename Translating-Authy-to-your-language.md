@@ -14,7 +14,7 @@ Make sure you also join the [support server](https://discord.gg/BDQA66sDkK) to g
 
 - When done, commit and push your changes
 
-- Go back to your fork repo on Github and create a pull request
+- Go back to your fork repo on Github and create a pull request (Unless there's already an open one for this language)
 
 ## Things to remember
 
