@@ -1,6 +1,6 @@
 Here I will explain how to help translate Authy
 
-Make sure you also join the [support server](https://discord.gg/BDQA66sDkK) to get the **Translator** role and receive updates when new keys are added
+Make sure you also join the [support server](https://discord.gg/jrebrmDD5X) to get the **Translator** role and receive updates when new keys are added
 
 ## The steps
 
