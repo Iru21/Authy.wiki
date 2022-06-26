@@ -19,4 +19,5 @@ Make sure you also join the [support server](https://discord.gg/jrebrmDD5X) to g
 ## Things to remember
 
 - %s and %d are placeholders so don't edit them out
+- Don't translate anything other than your language file
 
